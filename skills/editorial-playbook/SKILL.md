@@ -5,7 +5,7 @@ description: Run a research-to-publication workflow from a topic or an existing 
 
 # Editorial Playbook
 
-Version: 0.3.2. Use the bundled preparation and acceptance tools to coordinate research, bilingual writing and requested media. Use Evidence to Article v0.3.2 as the writing and article-audit engine. Read [references/run-guide.md](references/run-guide.md) first and [references/routing.md](references/routing.md) for dependency and repository details. The tools prepare and inspect a run; the host agent performs research, writing, review and media production.
+Version: 0.3.3. Use the bundled preparation and acceptance tools to coordinate research, bilingual writing and requested media. Use Evidence to Article v0.3.3 as the writing and article-audit engine. Read [references/run-guide.md](references/run-guide.md) first and [references/routing.md](references/routing.md) for dependency and repository details. The tools prepare and inspect a run; the host agent performs research, writing, review and media production.
 
 ## Establish one run
 
@@ -20,11 +20,14 @@ When code execution is unavailable, read the preset, pinned public core and rele
 - For a topic, define the question, scope and evidence needed using the research brief, then conduct research and build the claim ledger. A research brief is not a research report. Record source access and unresolved gaps.
 - For existing research, read it first, check its sources and cutoff, and investigate material gaps. Reuse sound research. A supplied report is an input to verification, not proof that every claim is true.
 - For a draft revision, reconstruct the original commission, accepted fixes from earlier rounds and the latest instructions using the actual brief, source versions and comments. Filenames and version numbers only help locate those materials. Preserve active scope, requested comparisons, approved content and still-applicable findings. For each replacement, name the instruction that superseded the earlier requirement and its affected deliverable. Apply a later explicit scope or length to that deliverable. Keep the requirement open when its source is unavailable.
+- When the reader approves the surrounding text and singles out a passage, bound the edit to that passage. Compare the accepted version with the final text outside the boundary, then reread the transitions on both sides. If a new source requires a correction elsewhere, identify the affected claim and explain that exception.
 - For cumulative revisions, prepare the run with `--revision-plan` as described in the run guide. Record each active obligation and its source before editing. Give the separate `revision_continuity` reviewer the cumulative brief, relevant source versions and final text. Trace each obligation to an exact current passage and evidence of what was preserved, repaired or superseded. For a commissioned comparison, check both requested endpoints and the meaningful difference or continuity. Anchor comment closure separately where applicable.
 
 ## Write, review and repair
 
 Read the workflow and quality guides. Delegate composition to the pinned core. Select a supported angle, give each section an explanatory purpose, and write Chinese and English independently from shared evidence. When grounded personal voice is selected, load the core authorial-voice reference; make analysis visible without inventing experience or increasing certainty.
+
+When updating an article to a later date, give the source reviewer the previous cutoff and claims whose status may have changed. Verify event and disclosure dates and carry only developments that change the answer for this reader. Ask the readability reviewer to read across each consequential table or section break and locate where the question raised before it is answered. When comparing conditional outcomes, keep the same actor and decision in view until the comparison is complete.
 
 Follow the core's criterion-by-criterion dispatch in `references/editorial-decisions.md`. Assign **one independent reviewer per applicable criterion**. Separate prose, source fidelity and delivery. Use distinct assignments for numerical evidence choice, consequences for the named reader, whether the ending answers the opening, closure of supplied comments and, when readers may lack background, `reader_teachback`. Show what an unfamiliar term lets someone do before relying on it. Preserve figures that explain scale, proportions, obligations or a decisive comparison. For a multi-party change, explain what each consequential party gives, receives or risks, and distinguish a stated purpose from an inference about intent.
 

@@ -2,7 +2,7 @@
 
 Review should locate and repair failures a reader or listener would encounter. Fluency, an AI-detector score and checklist completion do not establish accuracy or usefulness.
 
-Use the pinned core's [review and repair workflow](https://github.com/CopernicusP/evidence-to-article/blob/81ff2d1a15cbc9e2cf2cfb1c3baf2c14a5747153/skills/evidence-to-article/SKILL.md). The playbook adds package-level acceptance around that work.
+Use the pinned core's [review and repair workflow](https://github.com/CopernicusP/evidence-to-article/blob/edb0976667fcf5505db6996d66d7a9b37d217041/skills/evidence-to-article/SKILL.md). The playbook adds package-level acceptance around that work.
 
 ## Review responsibilities
 
@@ -10,8 +10,8 @@ Give each applicable criterion to a different independent reviewer. A lane group
 
 | Criterion | Question for its reviewer |
 | --- | --- |
-| Prose and readability | Where would the intended reader lose the thread? Quote the passage, explain the difficulty and identify a concrete repair. |
-| Source fidelity | Does the actual source support each material claim, including its units, period, denominator, attribution and uncertainty? |
+| Prose and readability | Where does the reader have to go back? Read across figures and headings. If the opening leaves a question pending, point to where the text answers it. Across two branches of a rule, check that the reader can follow the same decision and actor. |
+| Source fidelity | For a material figure, trace the date, unit, included components and denominator to the underlying record. For an update, verify what changed by the cutoff and distinguish an observed outcome from an authorized or possible one. |
 | Numerical evidence choice | Which figures establish scale, proportions, timing, obligations or a consequential comparison? Flag distracting figures and any cut that would leave the reader unable to judge magnitude or tradeoffs. Explain what inference each retained figure supports. |
 | Reader implications | What changes for the intended reader? When several parties are involved, trace what each contributes, gains, gives up or remains exposed to. Attribute a stated purpose to its source and label plausible incentives as inference. |
 | Reader teach-back | With only the article and the audience description, explain who does what, how one step leads to the next and why the result matters. If a step depends on unexplained knowledge, quote the first such passage. Record the actual retelling before consulting the source packet. |

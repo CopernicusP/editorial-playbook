@@ -1,5 +1,9 @@
 # Runtime validation
 
+## Version 0.3.3
+
+All 47 runtime tests passed with the 0.3.3 core. Topic and draft preparation loaded the locked files from a local checkout. Research preparation fetched the same nine files from the pinned public revision and verified their hashes. All three generated run briefs included the scoped-edit and passage-order review prompts. The existing manifest and delivery schemas still apply. These tests cover setup and acceptance mechanics; readability is assessed on the delivered article.
+
 ## Version 0.3.2
 
 All 47 native integration tests passed with the pinned Evidence to Article 0.3.2. The cumulative fixture preserves the prepared commission, requires renewed reviews for changed evidence, and applies the current body-length range over an older preset. The tests reject a missing plan, a mismatched retained digest, a substituted delivery, an incomplete list of physical PDF pages, an underfilled body and a Word file without a matching render receipt. A two-page synthetic PDF has a body observation on one page and a zero for references on the other. The checker verifies the actual PDF page count and the bound bytes. An identified reviewer must inspect the page content to supply the fractions.
