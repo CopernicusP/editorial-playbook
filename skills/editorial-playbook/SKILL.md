@@ -5,7 +5,7 @@ description: Run a research-to-publication workflow from a topic or an existing 
 
 # Editorial Playbook
 
-Version: 0.3.3. Use the bundled preparation and acceptance tools to coordinate research, bilingual writing and requested media. Use Evidence to Article v0.3.3 as the writing and article-audit engine. Read [references/run-guide.md](references/run-guide.md) first and [references/routing.md](references/routing.md) for dependency and repository details. The tools prepare and inspect a run; the host agent performs research, writing, review and media production.
+Version: 0.3.4. Use the bundled preparation and acceptance tools to coordinate research, bilingual writing and requested media. Use Evidence to Article v0.3.4 as the writing and article-audit engine. Read [references/run-guide.md](references/run-guide.md) first and [references/routing.md](references/routing.md) for dependency and repository details. The tools prepare and inspect a run; the host agent performs research, writing, review and media production.
 
 ## Establish one run
 
@@ -26,6 +26,8 @@ When code execution is unavailable, read the preset, pinned public core and rele
 ## Write, review and repair
 
 Read the workflow and quality guides. Delegate composition to the pinned core. Select a supported angle, give each section an explanatory purpose, and write Chinese and English independently from shared evidence. When grounded personal voice is selected, load the core authorial-voice reference; make analysis visible without inventing experience or increasing certainty.
+
+For a Chinese reading article, use the pinned core’s `references/channels.md` section “图文稿的主线与停顿” to plan the reader’s question and decide where a visual earns a pause. On an illustration-only revision, work from the accepted text, anchor each image to an exact passage and verify the ordered text and source links across the requested outputs. When an earlier request also asked for more explanation, complete and measure that prose change before placing the images.
 
 When updating an article to a later date, give the source reviewer the previous cutoff and claims whose status may have changed. Verify event and disclosure dates and carry only developments that change the answer for this reader. Ask the readability reviewer to read across each consequential table or section break and locate where the question raised before it is answered. When comparing conditional outcomes, keep the same actor and decision in view until the comparison is complete.
 

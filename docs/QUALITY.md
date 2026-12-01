@@ -2,7 +2,7 @@
 
 Review should locate and repair failures a reader or listener would encounter. Fluency, an AI-detector score and checklist completion do not establish accuracy or usefulness.
 
-Use the pinned core's [review and repair workflow](https://github.com/CopernicusP/evidence-to-article/blob/edb0976667fcf5505db6996d66d7a9b37d217041/skills/evidence-to-article/SKILL.md). The playbook adds package-level acceptance around that work.
+Use the pinned core's [review and repair workflow](https://github.com/CopernicusP/evidence-to-article/blob/8309170624fa90fc2bf366a8571be71fd302bacb/skills/evidence-to-article/SKILL.md). The playbook adds package-level acceptance around that work.
 
 ## Review responsibilities
 

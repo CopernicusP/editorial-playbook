@@ -4,7 +4,7 @@
 
 Editorial Playbook coordinates research, production and handoff using **[Evidence to Article](https://github.com/CopernicusP/evidence-to-article)** as its writing and review core. The bundled preset contains general bilingual financial-editorial requirements, without company branding, private accounts or internal source material.
 
-Version **0.3.3** · [Start here](docs/START-HERE.md) · [Workflow skill](skills/editorial-playbook/SKILL.md) · [Delivery preset](skills/editorial-playbook/references/presets/bilingual-finance.json) · [MIT license](LICENSE)
+Version **0.3.4** · [Start here](docs/START-HERE.md) · [Workflow skill](skills/editorial-playbook/SKILL.md) · [Delivery preset](skills/editorial-playbook/references/presets/bilingual-finance.json) · [MIT license](LICENSE)
 
 ## Start with one request
 
@@ -67,7 +67,7 @@ See [Start here](docs/START-HERE.md) for the commands and [the delivery contract
 
 A text-only AI can use the writing instructions, but cannot claim to have run scripts or generated files it cannot produce. Full packages require the capabilities listed in [Start here](docs/START-HERE.md). Support is capability-dependent; this repository does not promise identical execution in every AI product.
 
-The core is pinned to **v0.3.3**, commit `edb0976667fcf5505db6996d66d7a9b37d217041`. The [dependency lock](skills/editorial-playbook/references/engine-lock.json) identifies the exact source files. This repository does not maintain a second copy of the writing engine.
+The core is pinned to **v0.3.4**, commit `8309170624fa90fc2bf366a8571be71fd302bacb`. The [dependency lock](skills/editorial-playbook/references/engine-lock.json) identifies the exact source files. This repository does not maintain a second copy of the writing engine.
 
 ## Customize and contribute
 

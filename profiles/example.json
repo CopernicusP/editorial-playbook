@@ -5,9 +5,9 @@
   "purpose": "Editable public example, not organization policy or a machine-enforced schema",
   "engine": {
     "name": "evidence-to-article",
-    "version": "0.3.3",
+    "version": "0.3.4",
     "public_repository": "CopernicusP/evidence-to-article",
-    "source_commit": "edb0976667fcf5505db6996d66d7a9b37d217041"
+    "source_commit": "8309170624fa90fc2bf366a8571be71fd302bacb"
   },
   "execution": {
     "mode": "agent_reads_and_applies_profile",

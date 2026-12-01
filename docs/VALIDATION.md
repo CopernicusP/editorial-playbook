@@ -1,5 +1,9 @@
 # Runtime validation
 
+## Version 0.3.4
+
+All 47 runtime tests passed with the pinned 0.3.4 writing core. Topic and draft runs loaded the nine locked files offline. A research run fetched them from the pinned public revision. All three generated run guides linked to the same verified Chinese article-pacing section.
+
 ## Version 0.3.3
 
 All 47 runtime tests passed with the 0.3.3 core. Topic and draft preparation loaded the locked files from a local checkout. Research preparation fetched the same nine files from the pinned public revision and verified their hashes. All three generated run briefs included the scoped-edit and passage-order review prompts. The existing manifest and delivery schemas still apply. These tests cover setup and acceptance mechanics; readability is assessed on the delivered article.

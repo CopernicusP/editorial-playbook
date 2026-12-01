@@ -1,6 +1,6 @@
 # From a topic or research packet to a delivery package
 
-The playbook prepares and audits a run; the host agent performs research, writing and production. Use [Start here](START-HERE.md) to select the preset and package. The writing and evidence methods remain in [Evidence to Article v0.3.3](https://github.com/CopernicusP/evidence-to-article/tree/edb0976667fcf5505db6996d66d7a9b37d217041).
+The playbook prepares and audits a run; the host agent performs research, writing and production. Use [Start here](START-HERE.md) to select the preset and package. The writing and evidence methods remain in [Evidence to Article v0.3.3](https://github.com/CopernicusP/evidence-to-article/tree/8309170624fa90fc2bf366a8571be71fd302bacb).
 
 ## 1. Prepare the current task
 
@@ -26,9 +26,9 @@ The packet should include the question, relevant chronology, actors and roles, s
 
 Read the actual local core entry shown in `RUN.md` and its relevant references. Give the writer the brief, selected preset, evidence packet and current claim ledger. The [article request](../templates/article-request.md) provides a compact handoff.
 
-Compose Chinese and English independently from shared factual commitments. Their section order and paragraph boundaries may differ. Use the core's [channel guidance](https://github.com/CopernicusP/evidence-to-article/blob/edb0976667fcf5505db6996d66d7a9b37d217041/skills/evidence-to-article/references/channels.md) and the preset's selected voice.
+Compose Chinese and English independently from shared factual commitments. Their section order and paragraph boundaries may differ. Use the core's [channel guidance](https://github.com/CopernicusP/evidence-to-article/blob/8309170624fa90fc2bf366a8571be71fd302bacb/skills/evidence-to-article/references/channels.md) and the preset's selected voice.
 
-For a personal explanatory voice, apply [grounded authorial judgment](https://github.com/CopernicusP/evidence-to-article/blob/edb0976667fcf5505db6996d66d7a9b37d217041/skills/evidence-to-article/references/authorial-voice.md). Show which evidence deserves attention and why without inventing a memory, interview or experience. Chinese headings should carry concrete statements and advance the argument; emphasis should help the reader locate meaning.
+For a personal explanatory voice, apply [grounded authorial judgment](https://github.com/CopernicusP/evidence-to-article/blob/8309170624fa90fc2bf366a8571be71fd302bacb/skills/evidence-to-article/references/authorial-voice.md). Show which evidence deserves attention and why without inventing a memory, interview or experience. Chinese headings should carry concrete statements and advance the argument; emphasis should help the reader locate meaning.
 
 For podcast or video packages, follow [media production](MEDIA.md). The recording script and transcript of the finished audio serve different purposes. New assertions introduced by generated speech need evidence checks.
 
