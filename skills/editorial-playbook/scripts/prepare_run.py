@@ -259,7 +259,8 @@ Preparation only: no research, article, audio, video, review or publication has 
 
 - Read `run.json`, `profile.json` and `preflight.json` for this run's scope and gaps.
 - For a revision, reconstruct the commission and accepted changes through the latest instructions. Compare the supplied versions by their contents and provenance. Carry forward each active requirement, including any requested comparison. Record the location and reason for a superseding decision.
-- For a scoped edit, record the approved surrounding text and compare it after revision. For a new cutoff, verify the change against a dated source and distinguish the event date from its disclosure.
+- For a scoped edit, freeze the accepted source and mark the exact passage boundaries. Draft only the replacement and splice it into the frozen source. Compare the complete prefix and suffix for exact equality, including order and whitespace. Catch insertions and moves even when every original paragraph survives. For a formatted export, compare the surrounding blocks and their order and inspect both joins. Repair mismatches and recheck before delivery.
+- For a new cutoff, verify the change against a dated source and distinguish the event date from its disclosure.
 - Read the verified core entry: `{core_skill}`. Follow its local relative references.
 - Use the schema-2 `core-manifest.json` and the verified core's `references/manifest-contract.md`. Identify the one writer who integrates the run in `integrator_id`. Declare each article's `required_criteria` before assigning reviewers.
 - Include `readability`, `source_meaning` and `delivery`. Scope `number_relevance`, `reader_implications`, `reader_teachback`, `closing_synthesis` and `comment_closure`; put a concrete reason for each inapplicable one in that article's `inapplicable_criteria` object. Add further criteria from the brief.
